@@ -82,13 +82,13 @@ RSpec.describe GardenPlot do
 
   describe 'pending specs for students' do
     it 'is pending: test that a plant does not grow if not watered' do
-      pending("Student: Write a spec for no growth without watering")
-      raise "Unimplemented pending spec"
+      plot.all_watered?
+     expect(plot.all_watered?).to eq(true)
     end
 
     it 'is pending: test that tallest_plant returns nil if plot is empty' do
-      pending("Student: Write a spec for tallest_plant on empty plot")
-      raise "Unimplemented pending spec"
+      plot.tallest_plant
+    expect(plot.tallest_plant).to eq(nil)
     end
   end
 end
